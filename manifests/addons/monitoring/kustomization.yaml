@@ -15,7 +15,7 @@ helmCharts:
     valuesFile: loki-values.yaml
 
   - name: mimir-distributed
-    version: 4.5.0
+    version: 6.2.3
     repo: https://grafana.github.io/helm-charts
     releaseName: mimir
     namespace: monitoring
